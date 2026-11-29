@@ -61,6 +61,9 @@ Die Längsrahmenteile haben kleine Haken (2 mm), damit sie zusammenhalten. Desha
 _**Zusammenbau**_   
 Die Nasen der Frontrahmen werden zusammengehängt und durch die Noppen in den Querstreben sowie durch M3x25 mm Schrauben fixiert.   
 
+![Rahmenverbindung1](/images/300_pp2_frame_joint1.png "Rahmenverbindung1") ![Rahmenverbindung2](/images/300_pp2_frame_joint2.png "Rahmenverbindung2")     
+_Bild 4: Verschraubung der Frontrahmen_   
+
 _**Dateinamen**_:   
 Frontrahmen können Aussparungen für Steuerblöcke und/oder den OLED-Block (Steuerblock) enthalten. Dies steht dann in den Dateinamen:   
 
@@ -71,10 +74,12 @@ mit
 `1234 ...` Fenster (1 bis 4 oder OLED)   
 
 __*Beispiel*__   
-![Rahmen_Front_W_Oled_4](/images/300_Rahmen_Front_W_Oled_4.png "Rahmen_Front_W_Oled_4")   
- Ein Frontrahmen an der Westseite mit Oled-Aussparung und einem Fenster an der 4. Position hat somit den Dateinamen   
+Ein Frontrahmen an der Westseite mit Oled-Aussparung und einem Fenster an der 4. Position hat somit den Dateinamen   
 `frame_front_W_Oled_4_240mm_261013.FCStd`    
 
+![Rahmen_Front_W_Oled_4](/images/300_Rahmen_Front_W_Oled_4.png "Rahmen_Front_W_Oled_4")   
+_Bild 5: Rahmen West mit OLED und Fenster Nummer 4_
+ 
 ### Außenmaße des Rahmens
 ![Rahmen_Front_W_Oled_34_Maße](/images/300_Rahmen_Front_W_Oled_34_dim.png "Rahmen_Front_W_Oled_34_Maße")   
 
@@ -90,12 +95,12 @@ Es können aber auch 3D-Frontrahmen ohne Aussparungen verwendet werden.
 Die Querstreben für den 3D-Rahmen unterscheiden sich von den Holzquerstreben durch die Lage der seitlichen Bohrungen, Noppen bei den Bohrungen und die Lage der seitlichen Durchführung:   
 
 ![Bohrungen Querstreben](/images/300_3D_pos_holes_cross_member2.png "Bohrungen Querstreben")   
-_Bild 4: Maße der seitlichen Bohrungen und Durchführungen bei Holz- und 3D-Querstreben_   
+_Bild 6: Maße der seitlichen Bohrungen und Durchführungen bei Holz- und 3D-Querstreben_   
 
 Auf den seitlichen Bohrungen befinden sich Noppen, um die Frontteile zu fixieren. Die Größe der Noppen entspricht in etwa dem Kopf von Senkschrauben M3x25 mm.   
 
 ![Noppen Querstreben](/images/300_3D_nubs_cross_member.png "Noppen Querstreben")   
-_Bild 5: Noppen auf den seitlichen Bohrungen bei 3D-Querstreben_   
+_Bild 7: Noppen auf den seitlichen Bohrungen bei 3D-Querstreben_   
 
 _**Dateiname**_:   
 `Rahmen_Quer_230mm_260313.FCStd`   
@@ -105,7 +110,7 @@ _**Dateiname**_:
 # 5. Rahmen-Distanzplättchen
 Sollte die Zusammenstellung der Front- (oder Nord-) Rahmen zu kurz sein, so kann durch Einfügen von Rahmen-Distanzplättchen die passende Länge erreicht werden. Die Plättchen werden zB zwischen dem Front_E-Rahmen und dem Seitenteil eingefügt und haben Dicken von 0,8 mm, 1 mm, 2,5 mm oder 2 mm.   
 ![Rahmen-Distanzplättchen](/images/300_3D_frame_spacer_plate1.png "Rahmen-Distanzplättchen")   
-_Bild 6: Rahmen-Distanzplättchen_   
+_Bild 8: Rahmen-Distanzplättchen_   
 
 _**Dateinamen**_:   
 `Rahmen_Distanzplatte_0.8mm_260404.FCStd`   
