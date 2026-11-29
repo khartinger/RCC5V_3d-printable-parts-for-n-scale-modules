@@ -19,7 +19,7 @@ Dieses Verzeichnis enthält detaillierte Informationen zu den einzelnen Rahmente
 
 Die folgende Abbildung zeigt die Anordnung und Lage der einzelnen Rahmenteile.
 
-![Übersicht über Rahmenteile](/images/300_3D_frameparts_overview.png "Übersicht über Rahmenteile")
+![Übersicht über Rahmenteile](/images/300_3D_frameparts2_overview.png "Übersicht über Rahmenteile")
 
 *Abbildung 1: Übersicht über die Rahmenteile eines 750 mm langen Moduls*
 
@@ -89,7 +89,7 @@ Es können aber auch 3D-Frontrahmen ohne Aussparungen verwendet werden.
 # 4. Querstreben
 Die Querstreben für den 3D-Rahmen unterscheiden sich von den Holzquerstreben durch die Lage der seitlichen Bohrungen, Noppen bei den Bohrungen und die Lage der seitlichen Durchführung:   
 
-![Bohrungen Querstreben](/images/300_3D_pos_holes_cross_member.png "Bohrungen Querstreben")   
+![Bohrungen Querstreben](/images/300_3D_pos_holes_cross_member2.png "Bohrungen Querstreben")   
 _Bild 4: Maße der seitlichen Bohrungen und Durchführungen bei Holz- und 3D-Querstreben_   
 
 Auf den seitlichen Bohrungen befinden sich Noppen, um die Frontteile zu fixieren. Die Größe der Noppen entspricht in etwa dem Kopf von Senkschrauben M3x25 mm.   
