@@ -1,0 +1,18 @@
+
+import FreeCAD as App
+
+obj = App.ActiveDocument.getObject("ShapeString")
+
+m = App.Matrix()
+m.A11 = 0
+m.A12 = 0
+m.A13 = -1
+m.A21 = -1
+m.A22 = 0
+m.A23 = 0
+m.A31 = 0
+m.A32 = 1
+m.A33 = 0
+
+obj.Placement.Rotation = App.Rotation(m)
+App.ActiveDocument.recompute()
